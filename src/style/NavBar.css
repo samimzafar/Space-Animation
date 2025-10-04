@@ -1,0 +1,131 @@
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  padding: 2rem 7rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: transparent;
+  z-index: 1000;
+  transition: background-color 0.4s ease, backdrop-filter 0.4s ease;
+  height: 4rem; 
+  overflow: visible;
+}
+.navbar-logo {
+  height: 12rem;
+  width: auto;
+  transition: all 0.4s ease;
+  display: block;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.navbar.glass {
+  background-color: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+}
+
+/* ✅ Show only the white logo by default */
+.logo-container img.logo-white {
+  display: block;
+}
+.logo-container img.logo-blue {
+  display: none;
+}
+
+/* ✅ When scrolled (glass), show blue logo and hide white */
+.navbar.glass .logo-container img.logo-white {
+  display: none;
+}
+.navbar.glass .logo-container img.logo-blue {
+  display: block;
+}
+
+.logo-container {
+  position: relative;
+  height: 4rem; 
+  overflow: visible;
+}
+
+.logo-container img {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  height: 12rem; 
+  width: auto;
+  transition: all 0.3s ease;
+}
+
+.nav-button button {
+  background-color: #007bff;
+  border: none;
+  padding: 1rem 1.7rem;
+  color: white;
+  border-radius: 30px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.nav-button button:hover {
+  background-color: #0056b3;
+}
+
+/* Media Queries */
+
+@media (max-width: 768px) {
+  .navbar {
+    padding: 1rem 2rem;
+    height: 3.5rem;
+  }
+
+  .logo-container {
+    height: 3.5rem;
+  }
+
+  .logo-container img {
+    height: 8rem;
+  }
+
+  .nav-button button {
+    padding: 0.6rem 1.2rem;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .navbar {
+    padding: 0.8rem 1.5rem;
+    height: 3.2rem;
+  }
+
+  .logo-container img {
+    height: 6rem;
+  }
+
+  .nav-button button {
+    padding: 0.5rem 1rem;
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 360px) {
+  .navbar {
+    width: 360px;
+    padding: 0.5rem 1rem;
+    height: 3rem;
+  }
+
+  .logo-container img {
+    height: 4.5rem;
+  }
+
+  .nav-button button {
+    padding: 0.4rem 0.9rem;
+    font-size: 12px;
+  }
+}

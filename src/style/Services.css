@@ -1,0 +1,174 @@
+.services-section {
+  background: #060d1f;
+  padding: 80px 60px;
+  color: #fff;
+  border-radius: 40px;
+  margin: 4rem 3rem;
+}
+
+.services-header {
+  text-align: left;
+  margin-bottom: 40px;
+}
+
+.section-title {
+  font-size: 4rem;
+  font-weight: 800;
+  background: linear-gradient(-70deg, #a2facf, #64acff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-top: 5rem;
+  margin-left: 3rem;
+}
+
+.section-subtitle {
+  font-size: 1.5rem;
+  color: #aaa;
+  line-height: 1.5;
+  margin-left: 3rem;
+}
+.cards-wrapper {
+  display: flex;
+  justify-content: space-evenly;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.card-block {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.card-icons {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 15px;
+}
+
+.card-icons .icon {
+  font-size: 28px;
+  color: #ccc;
+  transition: transform 0.3s ease;
+}
+
+.card-icons .icon:hover {
+  transform: scale(1.2);
+  color: #7dfcbe;
+}
+
+.service-card {
+  background-color: #0c162d;
+  border:1px solid rgb(113 105 105);
+  padding: 25px;
+  border-radius: 12px;
+  width: 30rem;
+  box-shadow:0px 30px 150px 0px rgba(0, 39, 94, 0.8);
+}
+
+.service-card h3 {
+  font-size: 1.8rem;
+  color: white;
+}
+
+.service-card h3 span {
+  color: #7dfcbe;
+}
+
+.command-line{
+    font-size: .9rem;
+  color: #7dfcbe;
+  margin: 10px 0;
+  font-family: monospace;
+}
+.command-lines{
+    font-size: .9rem;
+  margin: 10px 0;
+  font-family: monospace;
+}
+
+.command-line span {
+  color: #00ff00;
+  font-weight: 700;
+}
+.big-card {
+  width: 90%;
+     margin-top: 10rem;
+    margin-left: 3rem;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.big-card .service-card{
+    width: 100%;
+}
+.big-card .service-card h3{
+    padding-top: 3rem;
+}
+.big-card .service-card .command-lines{
+    line-height: 2;
+}
+
+@media (max-width: 768px) {
+  .services-section {
+    margin: 0;                   
+    border-radius: 0;             
+    padding: 60px 20px;          
+    width: 100%;
+    background-color: #060d1f;    
+  }
+
+  .service-card {
+    width: 95%;                   /* 👈 Card thoda chhota */
+    padding: 20px;
+  }
+
+  .cards-wrapper {
+    gap: 20px;
+  }
+}
+@media (max-width: 480px) {
+  .services-section {
+    padding: 40px 15px;
+    margin-bottom: 10rem;
+  }
+
+  .service-card {
+    width: 100%;
+    padding: 16px;
+  }
+
+  .section-title {
+    margin: auto;
+    font-size: 2rem;
+    text-align: center;
+  }
+
+  .section-subtitle {
+    font-size: 1rem;
+    text-align: center;
+  }
+
+  .card-icons .icon {
+    font-size: 22px;
+  }
+
+  .command-line,
+  .command-lines {
+    font-size: 0.85rem;
+  }
+
+  .cards-wrapper {
+    gap: 15px;
+  }
+
+  .big-card {
+    width: 90%;
+    margin-top: 5rem;
+    margin-left: 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+}
+}

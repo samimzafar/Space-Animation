@@ -1,0 +1,200 @@
+.showcase-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 40px 100px;
+  background: #fff;
+  color: #0a0e1c;
+  flex-wrap: wrap;
+}
+
+.showcase-section.reverse {
+  flex-direction: row-reverse;
+}
+
+.content-side {
+    margin-left: 3rem;
+  flex: 1;
+  max-width: 600px;
+}
+
+.hifive-logo {
+  width: 221px;
+  margin: 20px 0;
+}
+
+.tech-icons span {
+  margin: 0 10px;
+  font-size: 3rem;
+  color: #837b7b;
+  transition: transform 0.3s ease;
+}
+
+.tech-icons span:hover {
+  transform: scale(1.2);
+  color: #007bff;
+}
+
+.desc {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 15px;
+  color: #444;
+}
+
+.stats {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  margin-top: 30px;
+  flex-wrap: wrap;
+}
+
+.stat h2 {
+  font-size: 48px;
+  font-weight: 800;
+  color: #00468B;
+  margin-bottom: 5px;
+}
+
+.stat p {
+  font-size: 12px;
+  color: #2b2a2a;
+  font-weight: 400;
+}
+
+.image-side {
+  flex: 1;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.phone-img {
+  width: 25rem;
+  height: auto;
+  margin-top: 3rem;
+}
+/* 🔷 Tablets - Max Width 1024px */
+@media (max-width: 1024px) {
+  .showcase-section {
+    flex-direction: column;
+    padding: 40px 40px;
+    align-items: center;
+    text-align: center;
+  }
+
+  .content-side {
+    margin: 0;
+    max-width: 100%;
+  }
+
+  .image-side {
+    margin-top: 20px;
+    justify-content: center;
+  }
+
+  .phone-img {
+    width: 20rem;
+  }
+
+  .hifive-logo {
+    width: 180px;
+  }
+
+  .tech-icons span {
+    font-size: 2.2rem;
+  }
+
+  .desc {
+    font-size: 1rem;
+  }
+
+  .stats {
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .stat h2 {
+    font-size: 36px;
+  }
+}
+
+/* 🟧 Mobiles - Max Width 768px */
+@media (max-width: 768px) {
+  .showcase-section {
+    padding: 40px 20px;
+  }
+
+  .phone-img {
+    width: 28rem;
+  }
+
+  .hifive-logo {
+    width: 160px;
+  }
+
+  .tech-icons span {
+    font-size: 2rem;
+  }
+
+  .desc {
+    font-size: 0.95rem;
+  }
+
+  .stat h2 {
+    font-size: 32px;
+  }
+
+  .stat p {
+    font-size: 11px;
+  }
+}
+
+/* 🟥 Smallest Devices - Max Width 480px */
+@media (max-width: 480px) {
+  .showcase-section {
+    padding: 30px 15px;
+  }
+
+  .phone-img {
+    width: 20rem;
+  }
+
+  .hifive-logo {
+    width: 140px;
+  }
+
+  .tech-icons span {
+    font-size: 1.7rem;
+  }
+
+  .desc {
+    font-size: 0.9rem;
+  }
+
+  .stat h2 {
+    font-size: 28px;
+  }
+
+  .stat p {
+    font-size: 10px;
+  }
+}
+
+/* 🟥 Extra Small (320px) */
+@media (max-width: 360px) {
+  .phone-img {
+    width: 13.5rem;
+  }
+
+  .tech-icons span {
+    font-size: 1.5rem;
+  }
+
+  .desc {
+    font-size: 0.85rem;
+  }
+}

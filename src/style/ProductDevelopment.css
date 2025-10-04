@@ -1,0 +1,76 @@
+.product-development {
+  padding: 5rem 1rem;
+  background-color: #fff;
+  text-align: center;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+h2 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 1rem;
+}
+
+.gradient-text {
+  background: linear-gradient(90deg, #2872ff, #9255dd, #f04fac);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.subtitle {
+  font-size: 1.1rem;
+  color: #555;
+  max-width: 800px;
+  margin: 0 auto 4rem;
+  line-height: 1.6;
+}
+
+.labs {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.lab-card {
+  position: relative;
+  flex: 1 1 300px;
+  max-width: 350px;
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 1rem;
+  border: 1px solid #c7bfbf;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  padding: 2rem;
+  text-align: left;
+  position: relative;
+  z-index: 1;
+}
+.lab-card h3 {
+  font-size: 1.5rem;
+  color: #222;
+  margin-bottom: 1rem;
+}
+
+.lab-card ul {
+  list-style: none;
+  padding: 0;
+}
+
+.lab-card li {
+  margin-bottom: 0.5rem;
+  color: #444;
+  padding-left: 1.2rem;
+  position: relative;
+}
+
+.lab-card li::before {
+  content: "✔";
+  position: absolute;
+  left: 0;
+  color: #00aaff;
+}
